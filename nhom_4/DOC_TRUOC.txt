@@ -1,0 +1,40 @@
+NHÓM 4 • CẢM BIẾN CHUYỂN ĐỘNG • 1.2.0+3
+
+BẮT ĐẦU TRÊN WINDOWS
+
+1. Giải nén sang một thư mục mới. Mở nhom_4 trong Android Studio, nơi có
+   pubspec.yaml. Giữ bản 1.1 để sao lưu. Không gỡ ứng dụng cũ nếu cần giữ dữ liệu.
+2. Ở Terminal của dự án, chạy flutter pub get lần đầu. Cần Internet nếu máy
+   chưa có các gói Flutter. Không cần VPN hoặc ứng dụng hỗ trợ bên ngoài.
+3. Nếu cần đồng bộ với máy tính, đóng đúng server bản cũ bằng Ctrl+C tại
+   cửa sổ của nó. Khi cả hai server đã tắt, có thể chép api\data\steps.json
+   từ bản cũ sang bản mới nếu muốn giữ lịch sử máy tính. Sao lưu trước khi chép.
+4. Mở start_api.bat của bản 1.2 một lần và để cửa sổ này mở. Nếu chỉ cần
+   đếm bước và xem lịch sử trên điện thoại thì có thể bỏ qua bước này.
+5. Nếu cấu hình Run trước đây từng có --dart-define=API_BASE_URL=... thì
+   xóa tham số đó một lần. Chọn Samsung SM-A135F thay cho Windows.
+   Bản mới có plugin Android nên cần khởi chạy lại đầy đủ, Hot Reload
+   riêng main.dart không cập nhật được phần Android.
+6. Mở ứng dụng, bấm Bắt đầu và cấp quyền Hoạt động thể chất khi được hỏi.
+   Trên máy có yêu cầu quyền Mạng cục bộ, hãy cho phép để đồng bộ.
+   Nhìn tên nguồn ngay trên vòng đếm. Nếu không có bộ đếm phần cứng,
+   giữ ứng dụng ở phía trước để dùng gia tốc kế.
+
+KHI ĐỔI WI-FI
+
+Đưa máy tính và điện thoại vào cùng mạng Wi-Fi cho phép liên lạc nội bộ.
+Giữ server chạy. Không sửa IP trong Dart. Nếu kết nối mạng vừa đổi,
+ứng dụng sẽ tìm lại server và thử định kỳ mỗi 20 giây khi ở phía trước.
+Chạm biểu tượng đồng bộ ở đầu màn hình để thử ngay.
+
+Nếu chỉ thấy “Lưu trên máy”, vẫn có thể đếm bước. Trên máy tính, mở
+http://localhost:8080/api/health để kiểm tra. Nếu thấy {"status":"ok"}
+thì server trên máy tính đã phản hồi. Đường truyền tới điện thoại cần
+được kiểm tra riêng. Xem README.md nếu đồng bộ chưa hoạt động.
+
+KIỂM THỬ KHÔNG TẠO APK
+
+Nhấp KIEM_TRA.bat để phân tích mã và chạy bộ kiểm thử. ZIP chỉ giao mã
+nguồn, không có APK. Nút Run trên thiết bị Android có thể khiến Flutter
+tự tạo và cài gói debug. Nếu cấm cả gói debug, chỉ dùng KIEM_TRA.bat.
+

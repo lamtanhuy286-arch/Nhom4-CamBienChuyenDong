@@ -1,0 +1,86 @@
+=== clean-pub.log ===
+Resolving dependencies...
+Downloading packages...
+  flutter_lints 4.0.0 (6.0.0 available)
+  http_parser 4.1.2 (4.1.3 available)
+  lints 4.0.0 (6.1.0 available)
+  vector_math 2.4.3 (2.4.4 available)
+Got dependencies!
+4 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+
+=== clean-analysis.log ===
+Analyzing nhom_4...                                             
+No issues found! (ran in 1.5s)
+
+=== clean-tests.log ===
+00:00 +0: loading test/widget_test.dart
+00:00 +0: test/widget_test.dart: pedometer thật qua kênh giả lập, tạm dừng và chống cộng đôi
+Đồng bộ sẽ tự thử lại. Chưa tìm thấy máy chủ của nhóm.
+Đồng bộ sẽ tự thử lại. Chưa tìm thấy máy chủ của nhóm.
+Đồng bộ sẽ tự thử lại. Chưa tìm thấy máy chủ của nhóm.
+00:01 +1: test/widget_test.dart: Khi plugin báo thiếu cảm biến, chuyển sang Step Detector
+Đồng bộ sẽ tự thử lại. Chưa tìm thấy máy chủ của nhóm.
+00:01 +2: test/widget_test.dart: Chỉ có gia tốc kế, không cần máy chủ
+Đồng bộ sẽ tự thử lại. Chưa tìm thấy máy chủ của nhóm.
+Đồng bộ sẽ tự thử lại. Chưa tìm thấy máy chủ của nhóm.
+00:02 +3: test/widget_test.dart: Không còn cảm biến sẽ dừng an toàn
+Đồng bộ sẽ tự thử lại. Chưa tìm thấy máy chủ của nhóm.
+Đồng bộ sẽ tự thử lại. Chưa tìm thấy máy chủ của nhóm.
+00:02 +4: test/widget_test.dart: Giao diện điện thoại nhỏ, xem các tab khi không có API
+Đồng bộ sẽ tự thử lại. Chưa tìm thấy máy chủ của nhóm.
+Đồng bộ sẽ tự thử lại. Chưa tìm thấy máy chủ của nhóm.
+00:02 +5: loading test/step_detector_test.dart
+00:03 +5: test/step_detector_test.dart: Đứng yên
+00:03 +6: test/step_detector_test.dart: Nhiễu nhẹ
+00:03 +7: test/step_detector_test.dart: Đi bộ 500 ms
+00:03 +8: test/step_detector_test.dart: Chạy 280 ms
+00:03 +9: test/step_detector_test.dart: Đi nhanh 240 ms
+00:03 +10: test/step_detector_test.dart: Xung cực mạnh
+00:03 +11: test/step_detector_test.dart: Không đếm hai lần trong 220 ms
+00:03 +12: loading test/journal_test.dart
+00:04 +12: test/journal_test.dart: Đếm phần tăng, bỏ số tích lũy, sự kiện lặp và lần khởi động lại
+00:04 +13: test/journal_test.dart: Nhập dữ liệu đang có từ bản 1.1
+00:04 +14: test/journal_test.dart: Đóng mở lại sau mất mạng và đồng bộ cả ngày hôm qua
+00:04 +15: test/journal_test.dart: Không bỏ sót bước mới khi PUT cũ vừa kết thúc
+00:04 +16: test/journal_test.dart: Không phục hồi số bước trước khi người dùng đặt lại
+00:04 +17: test/journal_test.dart: Mất file máy chủ, tự khôi phục từ lịch sử máy
+00:04 +18: test/journal_test.dart: Không ghi đè số mới bằng dữ liệu của máy chủ cũ
+00:04 +19: test/journal_test.dart: Giữ các giờ cũ khi bắt đầu đếm trước lần đồng bộ đầu tiên
+00:04 +20: test/journal_test.dart: Đặt lại khi mất Wi-Fi rồi đếm tiếp và mở lại ứng dụng
+00:04 +21: loading test/step_api_test.dart
+00:04 +21: test/step_api_test.dart: loads step history from the API
+00:04 +22: test/step_api_test.dart: returns null when the API has no record for a day
+00:04 +23: test/step_api_test.dart: Đổi IP khi đang mở, bỏ địa chỉ cũ và xác minh lại
+00:04 +24: test/step_api_test.dart: Không gửi bản ghi cho máy chỉ trả status ok
+00:04 +25: test/step_api_test.dart: Mất mạng rồi tìm lại được máy chủ
+00:04 +26: test/step_api_test.dart: Không nhận phản hồi cũ sau đổi mạng
+00:04 +27: test/step_api_test.dart: Giới hạn chờ, không treo nếu server im lặng
+00:04 +28: test/step_api_test.dart: Từ chối xác nhận PUT sai nội dung
+00:04 +29: test/step_api_test.dart: Từ chối sai ngày, số âm và thiếu giờ
+00:05 +30: loading test/lan_test.dart
+00:05 +30: test/lan_test.dart: Gói UDP không đúng phiên hoặc bị sửa
+00:05 +31: test/lan_test.dart: UDP thật không có máy chủ sẽ hết thời gian chờ
+00:05 +32: test/lan_test.dart: UDP và HTTP thật, đổi máy chủ, ghi đọc lịch sử JSON
+00:05 +33: test/lan_test.dart: API từ chối ghi lặp và ngày không hợp lệ
+00:05 +34: test/lan_test.dart: UDP broadcast thực trên mạng vòng lặp Linux
+00:05 +35: All tests passed!
+
+=== clean-server.log ===
+Nhom 4 v1.2 | API http://localhost:8080/api/health
+Tu tim may chu qua Wi-Fi (UDP 43817). Giu cua so nay mo.
+UDP broadcast -> HTTP signed health OK http://127.0.0.1:8080
+{"status":"ok"}
+{"days":[]}
+
+=== clean-kotlin.log ===
+MainActivity$configureFlutterEngine$monitor$1.class
+MainActivity.class
+StepService$Companion.class
+StepService.class
+
+=== web_final.log ===
+Compiling lib/main.dart for the Web...                          
+Font asset "MaterialIcons-Regular.otf" was tree-shaken, reducing it from 1645184 to 3500 bytes (99.8% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Compiling lib/main.dart for the Web...                             32.3s
+✓ Built build/web

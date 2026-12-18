@@ -1,0 +1,40 @@
+NHÓM 4 • BẢN 1.2.0+3 • KIỂM TRA MÃ NGUỒN NGÀY 17/12/2026
+
+Kết quả trên Linux x64, Flutter 3.50.3 stable, Dart 3.14.3
+
+• Đã lấy đúng phụ thuộc theo pubspec.lock với flutter pub get --offline
+  từ bộ nhớ đệm sau khi chuẩn bị đủ gói, gồm pedometer 4.2.0.
+• flutter analyze --no-pub không ghi nhận vấn đề.
+• flutter test --no-pub --concurrency=1 -r expanded đạt 35/35.
+• flutter build web --no-pub --no-wasm-dry-run đã biên dịch thành công.
+• Trình biên dịch Kotlin 2.3.0 đã biên dịch MainActivity.kt, StepService.kt
+  và mã Android của pedometer 4.2.0 thành các lớp JVM 17. Đã dùng android.jar
+  API 35, flutter.jar của Flutter 3.50.3 và AndroidX. Đây là kiểm tra biên
+  dịch riêng phần Kotlin. Chưa chạy toàn bộ quy trình Gradle trên Windows.
+• Đã giải nén bản phát hành vào thư mục mới, lấy gói từ bộ nhớ đệm, phân
+  tích lại, chạy lại toàn bộ 35 kiểm thử, biên dịch lại phần Kotlin và
+  bật API bằng Dart ở cổng 8080. Xem nhật ký kèm theo.
+
+Phạm vi 35 kiểm thử
+
+  7  Thuật toán dự phòng với xung giả lập, đứng yên, nhiễu và đi bộ/chạy.
+  9  Bộ đếm tích lũy và nhật ký cục bộ, nhập khóa 1.1, mất mạng, đặt lại,
+     lưu nhiều ngày, nhận xác nhận PUT muộn và gửi lại dữ liệu còn chờ.
+  9  Máy khách API với HTTP giả lập, đổi địa chỉ, mất kết nối, phản hồi
+     sai, thời gian chờ và kiểm tra dữ liệu.
+  5  Mạng và server, gồm socket UDP/HTTP thật trên cùng máy Linux, chuyển
+     từ 127.0.0.1 sang 127.0.0.2, kiểm tra chữ ký và ghi đọc JSON.
+  5  Giao diện Flutter với sự kiện cảm biến giả lập qua các kênh plugin,
+     chống đếm trùng, chuyển nguồn, thiếu cảm biến, 3 tab ở 360 × 740.
+
+Trên Windows có 34 kiểm thử vì bài phát UDP tới 127.255.255.255 chỉ dành
+cho giao diện vòng lặp Linux. Nhật ký máy chủ vắng mặt trong ca giao diện
+là tình huống chủ đích để kiểm tra ứng dụng vẫn hoạt động khi mất mạng.
+
+Chưa kiểm chứng
+
+Chưa chạy trên Samsung SM-A135F, chưa đo độ chính xác bằng bước chân thật,
+chưa chuyển giữa hai bộ phát Wi-Fi vật lý, chưa thử chính sách tường lửa
+Windows hoặc đường dự phòng ADB trên máy người dùng. Không tạo hay cài APK.
+Các bước đối chiếu trên thiết bị nằm trong README.md.
+

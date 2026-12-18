@@ -1,0 +1,25 @@
+name: nhom_4
+description: Ung dung cam bien chuyen dong - dem buoc chan, theo doi van dong (Nhom 4)
+publish_to: 'none'
+version: 1.2.0+3
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  crypto: ^3.0.6
+  pedometer: ^4.2.0
+  sensors_plus: ^5.0.0
+  shared_preferences: ^2.2.0
+  web: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

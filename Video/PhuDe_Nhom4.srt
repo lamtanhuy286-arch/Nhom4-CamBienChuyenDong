@@ -1,0 +1,146 @@
+1
+00:00:00,350 --> 00:00:01,619
+Xin chào thầy và các bạn.
+
+2
+00:00:01,619 --> 00:00:02,685
+Chúng em là nhóm bốn.
+
+3
+00:00:02,685 --> 00:00:07,153
+Hôm nay, nhóm sẽ giới thiệu ứng dụng đếm bước chân và
+theo dõi vận động trên điện thoại.
+
+4
+00:00:08,390 --> 00:00:11,397
+Trong video này, ứng dụng chạy với dữ liệu cảm biến mô
+phỏng.
+
+5
+00:00:11,397 --> 00:00:14,404
+Chúng em bắt đầu với chín trăm tám mươi bước đã lưu trên
+máy.
+
+6
+00:00:15,630 --> 00:00:18,112
+Nhấn vào hình bút chì, nhập một nghìn, rồi bấm lưu.
+
+7
+00:00:18,112 --> 00:00:19,377
+Ứng dụng tính lại tiến độ.
+
+8
+00:00:19,377 --> 00:00:21,714
+Lúc này, người dùng chỉ còn thiếu hai mươi bước.
+
+9
+00:00:22,950 --> 00:00:27,222
+Khi bấm bắt đầu, ứng dụng dùng thư viện đếm bước để đọc
+bộ đếm tích lũy của điện thoại.
+
+10
+00:00:27,222 --> 00:00:29,382
+Giá trị đầu tiên dùng làm mốc cho phiên mới.
+
+11
+00:00:30,590 --> 00:00:33,848
+Ở đây, bộ đếm tăng từ hai nghìn lên hai nghìn không trăm
+hai mươi.
+
+12
+00:00:33,848 --> 00:00:35,526
+Ứng dụng chỉ cộng phần chênh lệch.
+
+13
+00:00:35,526 --> 00:00:38,438
+Tín hiệu gia tốc đồng thời giúp nhận biết trạng thái đi bộ.
+
+14
+00:00:39,670 --> 00:00:43,146
+Khi tổng số bước đạt một nghìn, ứng dụng hiển thị thông
+báo chúc mừng.
+
+15
+00:00:43,146 --> 00:00:45,231
+Nhấn đồng ý để quay lại màn hình theo dõi.
+
+16
+00:00:46,470 --> 00:00:50,941
+Mỗi bước được quy ước dài không phẩy bảy mét và tiêu hao
+không phẩy không bốn ki lô ca lo.
+
+17
+00:00:50,941 --> 00:00:52,530
+Kết quả chỉ mang tính ước lượng.
+
+18
+00:00:53,750 --> 00:00:56,062
+Sau khi tạm dừng, chúng em mở biểu đồ theo giờ.
+
+19
+00:00:56,062 --> 00:00:57,784
+Mỗi cột ứng với một giờ trong ngày.
+
+20
+00:00:57,784 --> 00:01:00,786
+Cột cao nhất ghi nhận bốn trăm hai mươi bước lúc mười ba
+giờ.
+
+21
+00:01:01,990 --> 00:01:04,735
+Trong mục lịch sử, người dùng so sánh bảy ngày gần nhất.
+
+22
+00:01:04,735 --> 00:01:09,293
+Bên dưới biểu đồ, mỗi dòng cho biết số bước, quãng đường
+và năng lượng ước tính của một ngày.
+
+23
+00:01:10,510 --> 00:01:12,154
+Nhóm thử mô phỏng lỗi bộ đếm chính.
+
+24
+00:01:12,154 --> 00:01:15,536
+Dòng trạng thái chuyển sang cảm biến phát hiện từng bước
+của điện thoại.
+
+25
+00:01:15,536 --> 00:01:18,683
+Nếu cả hai nguồn đều thiếu, ứng dụng ước tính bước bằng
+gia tốc kế.
+
+26
+00:01:19,910 --> 00:01:23,721
+Nếu máy tính chưa bật máy chủ, người dùng vẫn xem và
+lưu được bước chân.
+
+27
+00:01:23,721 --> 00:01:27,108
+Khi đổi mạng, ứng dụng tự tìm lại máy chủ trên cùng mạng
+nội bộ.
+
+28
+00:01:28,310 --> 00:01:31,877
+Trong bài kiểm tra riêng, nhóm gửi bản ghi một nghìn bước
+tới máy chủ.
+
+29
+00:01:31,877 --> 00:01:33,966
+Sau đó nhóm đọc lại lịch sử và đối chiếu.
+
+30
+00:01:33,966 --> 00:01:35,903
+Kết quả trùng khớp với dữ liệu đã gửi.
+
+31
+00:01:37,110 --> 00:01:39,347
+Cả ba mươi lăm bài kiểm thử tự động đều đạt.
+
+32
+00:01:39,347 --> 00:01:43,922
+Để đánh giá độ chính xác trên điện thoại thật, cần đi bộ và
+đối chiếu với số bước đếm tay.
+
+33
+00:01:43,922 --> 00:01:45,701
+Cảm ơn thầy và các bạn đã theo dõi.
