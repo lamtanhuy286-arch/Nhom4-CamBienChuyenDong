@@ -1,6 +1,6 @@
 # Video demo ứng dụng Nhóm 4
 
-[Đọc lời thuyết minh theo từng mốc thời gian](PhuDe_Nhom4.srt)
+[Xem video demo trên YouTube](https://youtu.be/lHc9Zk6vwzY)
 
 Video dài khoảng 1 phút 47 giây. Dữ liệu bước chân, gia tốc và lịch sử của giao diện là dữ liệu thử nghiệm. Máy chủ Dart chạy riêng để kiểm tra việc lưu và đọc lại 1.000 bước.
 

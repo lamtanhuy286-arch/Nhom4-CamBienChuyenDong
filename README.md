@@ -9,7 +9,7 @@
 | Mã nguồn Flutter, Kotlin và máy chủ Dart | [Dự án nhom_4](nhom_4/) |
 | Slide thuyết trình | [Điện thoại đếm bước như thế nào?](Slides/Nhom4_NguyenLy_10slide.pptx) |
 | Tài liệu hướng dẫn | [Đọc PDF](TaiLieu/Huong_dan_Nhom4.pdf) hoặc [tải Word](TaiLieu/Huong_dan_Nhom4.docx) |
-| Video demo | [Nội dung demo](Video/README.md) và [phụ đề tiếng Việt](Video/PhuDe_Nhom4.srt) |
+| Video demo | [Xem video demo trên YouTube](https://youtu.be/lHc9Zk6vwzY) và [phụ đề tiếng Việt](Video/PhuDe_Nhom4.srt) |
 
 ## Chạy ứng dụng
 
